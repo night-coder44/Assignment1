@@ -1,0 +1,5 @@
+﻿  Assignment#1.cpp
+C:\Users\enesk\source\repos\Assignment#1\Assignment#1\Assignment#1.cpp(272,42): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+C:\Users\enesk\source\repos\Assignment#1\Assignment#1\Assignment#1.cpp(283,45): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\enesk\source\repos\Assignment#1\Assignment#1\Assignment#1.cpp(296,43): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  Assignment#1.vcxproj -> C:\Users\enesk\source\repos\Assignment#1\x64\Debug\Assignment#1.exe
